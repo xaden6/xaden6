@@ -18,3 +18,5 @@ i like a lot of things. i also like to read and my favourite colour is blue. I l
 
 check this out pls https://hi-reisen.straw.page
 ps if you see me offline for more than a day then im probably on holiday somewhere or busy as hell
+
+also im so fucking sorry if you whispered to me and i didnt reply fuckkkkk
